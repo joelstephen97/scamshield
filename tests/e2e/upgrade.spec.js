@@ -28,7 +28,7 @@ test('0.3.1 settings + history load, migrate additively, and the UI works', asyn
   const opts = await context.newPage(); await opts.goto(`chrome-extension://${extensionId}/options.html#trusted`);
   await expect(opts.locator('#allowlist')).toContainText('trusted-shop.example');
   // allowlisted host stays silent on a scammy page (host resolves to the fixture server)
-  const page = await context.newPage(); await page.goto('http://amazon.ae:5599/lookalike.html'); await page.waitForTimeout(800);
+  const page = await context.newPage(); await page.goto('https://amazon.ae:5600/lookalike.html'); await page.waitForTimeout(800);
   await expect(page.locator('.scamshield-banner')).toHaveCount(0);
 });
 

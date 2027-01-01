@@ -39,7 +39,7 @@ test('a real brand domain (allowlist short-circuit) never shows brand-impersonat
   // SAFE_DOMAINS — the page must show no banner at all, confirming the
   // allowlist gate (not merely a lucky score) is what keeps it clean.
   const page = await context.newPage();
-  await page.goto('http://accounts.google.com:5599/clean.html');
+  await page.goto('https://accounts.google.com:5600/clean.html');
   await page.waitForTimeout(1000);
   await expect(page.locator('.scamshield-interstitial')).toHaveCount(0);
   await expect(page.locator('.scamshield-banner')).toHaveCount(0);

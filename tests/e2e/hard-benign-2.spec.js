@@ -88,7 +88,7 @@ test('google.com.sa (a brand regional site) shows no banner and an empty badge',
 
 test('a user-content host of a safe registrable (sites.google.com) is still checked: tech-scam overlay shows', async ({ context }) => {
   const page = await context.newPage();
-  await page.goto('http://sites.google.com:5599/techscam.html');
+  await page.goto('https://sites.google.com:5600/techscam.html');
   await expect(page.locator('.scamshield-overlay')).toBeVisible({ timeout: 10000 });
 });
 

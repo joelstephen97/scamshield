@@ -199,7 +199,7 @@ test('tech-support scare page on a user-content host of a popular site (dropbox.
   // Prove the premise: the registrable IS popular, so only the user-content exemption lets the overlay through.
   expect(await sw.evaluate(() => isPopularHost('scare.dropbox.com'))).toBe(true);
   const page = await context.newPage();
-  await page.goto('http://scare.dropbox.com:5599/techscam.html');
+  await page.goto('https://scare.dropbox.com:5600/techscam.html');
   await expect(page.locator('.scamshield-overlay')).toBeVisible({ timeout: 8000 });
 });
 test('tech-support scare page on a popular host (www.google.com) is shielded: no overlay', async ({ context }) => {
@@ -248,7 +248,7 @@ test('safe-domain host suppresses warnings even on scammy content', async ({ con
   const page = await context.newPage();
   // amazon.ae resolves to the local fixtures server (see fixtures.js);
   // lookalike.html carries scam phrases that would otherwise warn.
-  await page.goto('http://amazon.ae:5599/lookalike.html');
+  await page.goto('https://amazon.ae:5600/lookalike.html');
   await page.waitForTimeout(800);
   await expect(page.locator('.scamshield-banner')).toHaveCount(0);
   await expect(page.locator('.scamshield-overlay')).toHaveCount(0);
@@ -263,7 +263,7 @@ test('SSO form posting to a known auth provider shows no banner and no submit mo
   await page.click('button[type="submit"]');
   await expect(page.locator('.scamshield-overlay')).toHaveCount(0);
   // the form actually submits (navigates to the auth provider)
-  await page.waitForURL(/accounts\.google\.com:5599\/clean\.html/, { timeout: 5000 });
+  await page.waitForURL(/accounts\.google\.com:5600\/clean\.html/, { timeout: 5000 });
 });
 
 // task #16 fix: "Continue with Google" / "Sign in with Facebook" SSO buttons
