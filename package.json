@@ -4,7 +4,7 @@
   "description": "On-device scam & phishing detection for Chromium and Firefox.",
   "private": true,
   "license": "GPL-3.0-or-later",
-  "author": "Joel Stephen <jojostev@gmail.com> (https://github.com/joelstephen97)",
+  "author": "Joel Stephen <joel.stephen.work@gmail.com> (https://github.com/joelstephen97)",
   "homepage": "https://joelstephen97.github.io/scamshield/",
   "repository": {
     "type": "git",

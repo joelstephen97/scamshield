@@ -60,4 +60,4 @@ Windows note: run Playwright headed with `set HEADLESS=false && npx playwright t
 
 ## Code of conduct
 
-Be kind and constructive. Harassment or personal attacks are not tolerated; the maintainer may close or lock threads that don't meet that bar. Questions: jojostev@gmail.com.
+Be kind and constructive. Harassment or personal attacks are not tolerated; the maintainer may close or lock threads that don't meet that bar. Questions: joel.stephen.work@gmail.com.

@@ -89,7 +89,7 @@ ScamShield is a general-purpose safety tool, is not directed at children, and co
 
 ## 11. Security
 
-Everything the extension sends or receives uses HTTPS. Report submissions and icon fetches carry no cookies or credentials. Relay administration endpoints are token-protected and the data is purged on a schedule. Please report security problems to jojostev@gmail.com (see `SECURITY.md` in the repository).
+Everything the extension sends or receives uses HTTPS. Report submissions and icon fetches carry no cookies or credentials. Relay administration endpoints are token-protected and the data is purged on a schedule. Please report security problems to joel.stephen.work@gmail.com (see `SECURITY.md` in the repository).
 
 ## 12. Changes to this policy
 
@@ -97,4 +97,4 @@ We will update this page when the extension's data practices change (for example
 
 ## 13. Contact
 
-Joel Stephen · jojostev@gmail.com · <https://github.com/joelstephen97/scamshield>
+Joel Stephen · joel.stephen.work@gmail.com · <https://github.com/joelstephen97/scamshield>

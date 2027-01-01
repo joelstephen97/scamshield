@@ -280,7 +280,7 @@ Bug reports, false positives and missed scams are the most useful contributions 
 
 ## Security
 
-Please report vulnerabilities privately to **jojostev@gmail.com** rather than in a public issue — see [SECURITY.md](SECURITY.md) for scope (extension + relay) and what to expect.
+Please report vulnerabilities privately to **joel.stephen.work@gmail.com** rather than in a public issue — see [SECURITY.md](SECURITY.md) for scope (extension + relay) and what to expect.
 
 ## License
 
@@ -292,4 +292,4 @@ Third-party data: the threat feed aggregates 14 open-source threat databases, ea
 
 ScamShield is free, ad-free and on-device. If it helped you, consider supporting development via [GitHub Sponsors](https://github.com/sponsors/joelstephen97) or [PayPal](https://www.paypal.me/joelstephen1). Donations never change the privacy promise: nothing leaves your device.
 
-Made by [Joel Stephen](https://joelstephen.dev/) · contact: jojostev@gmail.com
+Made by [Joel Stephen](https://joelstephen.dev/) · contact: joel.stephen.work@gmail.com
