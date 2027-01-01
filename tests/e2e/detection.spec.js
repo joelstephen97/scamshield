@@ -263,7 +263,7 @@ test('SSO form posting to a known auth provider shows no banner and no submit mo
   await page.click('button[type="submit"]');
   await expect(page.locator('.scamshield-overlay')).toHaveCount(0);
   // the form actually submits (navigates to the auth provider)
-  await page.waitForURL(/accounts\.google\.com:5600\/clean\.html/, { timeout: 5000 });
+  await page.waitForURL(/^https:\/\/accounts\.google\.com:5600\/clean\.html/, { timeout: 5000 });
 });
 
 // task #16 fix: "Continue with Google" / "Sign in with Facebook" SSO buttons
